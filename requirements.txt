@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+spacy
+sqlmodel
+scikit-learn
+statsmodels
+streamlit
+
